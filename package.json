@@ -6,7 +6,11 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "deploy:vercel": "vercel --prod",
+    "deploy:domestic": "bash scripts/deploy-local.sh domestic",
+    "deploy:both": "bash scripts/deploy-local.sh both",
+    "setup:server": "bash scripts/setup-domestic-server.sh"
   },
   "dependencies": {
     "@ant-design/icons": "^6.0.0",
